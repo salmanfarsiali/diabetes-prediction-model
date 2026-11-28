@@ -99,7 +99,7 @@ Feature importance analysis was performed to understand which input features con
 
 ### Visualization
 
-![Random Forest Feature Importance](images/random_forest_feature_importance.png)
+![Random Forest Feature Importance](images/Random Forest Feature Importance.png)
 
 The analysis shows that Insulin has the highest feature importance, followed by Glucose and SkinThickness.
 
